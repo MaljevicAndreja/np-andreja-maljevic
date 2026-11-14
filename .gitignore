@@ -1,3 +1,4 @@
+
 # Python virtuelno okruzenje
 .venv/
 
@@ -12,5 +13,8 @@ __pycache__/
 .ruff_cache/
 
 # macOS sistemske datoteke
-.DS_Storezadatak_2/izvjestaj.txt
+.DS_Store
+
+# Generisani izvjestaji i logovi
 zadatak_2/izvjestaj.txt
+zadatak_3/trening_log.txt
