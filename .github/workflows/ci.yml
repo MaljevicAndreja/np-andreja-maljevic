@@ -32,3 +32,25 @@ jobs:
 
       - name: Pip-audit
         run: python -m pip_audit
+
+  test-zadatak-5:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r zadatak_5/requirements.txt
+          python -m pip install ruff
+
+      - name: Ruff
+        run: python -m ruff check zadatak_5
+
+      - name: Pytest
+        run: python -m pytest zadatak_5 -v
